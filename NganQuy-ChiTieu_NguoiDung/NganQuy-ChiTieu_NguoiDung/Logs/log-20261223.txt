@@ -1,0 +1,87 @@
+2026-12-23 16:24:52.071 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-23 16:24:52.301 +07:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2026-12-23 16:24:52.321 +07:00 [DBG] Hosting starting
+2026-12-23 16:24:52.417 +07:00 [INF] User profile is available. Using 'C:\Users\haida_cxpflk1\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-23 16:24:52.444 +07:00 [DBG] Reading data from file 'C:\Users\haida_cxpflk1\AppData\Local\ASP.NET\DataProtection-Keys\key-0ccebd60-f85e-46b9-b550-b8ef20733998.xml'.
+2026-12-23 16:24:52.504 +07:00 [DBG] Found key {0ccebd60-f85e-46b9-b550-b8ef20733998}.
+2026-12-23 16:24:52.550 +07:00 [DBG] Considering key {0ccebd60-f85e-46b9-b550-b8ef20733998} with expiration date 2027-02-23 08:56:14Z as default key.
+2026-12-23 16:24:52.558 +07:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=11.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-12-23 16:24:52.564 +07:00 [DBG] Decrypting secret element using Windows DPAPI.
+2026-12-23 16:24:52.573 +07:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=11.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-12-23 16:24:52.584 +07:00 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-12-23 16:24:52.589 +07:00 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-12-23 16:24:52.597 +07:00 [DBG] Using key {0ccebd60-f85e-46b9-b550-b8ef20733998} as the default key.
+2026-12-23 16:24:52.601 +07:00 [DBG] Key ring with default key {0ccebd60-f85e-46b9-b550-b8ef20733998} was loaded during application startup.
+2026-12-23 16:24:52.928 +07:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-23 16:24:53.089 +07:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-23 16:24:53.538 +07:00 [INF] Now listening on: https://localhost:5011
+2026-12-23 16:24:53.547 +07:00 [INF] Now listening on: http://localhost:5010
+2026-12-23 16:24:53.551 +07:00 [DBG] Loaded hosting startup assembly NganQuy-ChiTieu_NguoiDung
+2026-12-23 16:24:53.553 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-23 16:24:53.556 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-23 16:24:53.559 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-23 16:24:53.585 +07:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v11.0.0.0.
+2026-12-23 16:24:53.589 +07:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v11.0.0.0.
+2026-12-23 16:24:53.804 +07:00 [DBG] Connection id "0HNR0QQD4TTJJ" received FIN.
+2026-12-23 16:24:53.804 +07:00 [DBG] Connection id "0HNR0QQD4TTJI" received FIN.
+2026-12-23 16:24:53.804 +07:00 [DBG] Connection id "0HNR0QQD4TTJH" accepted.
+2026-12-23 16:24:53.804 +07:00 [DBG] Connection id "0HNR0QQD4TTJI" accepted.
+2026-12-23 16:24:53.822 +07:00 [DBG] Connection id "0HNR0QQD4TTJH" started.
+2026-12-23 16:24:53.827 +07:00 [DBG] Connection id "0HNR0QQD4TTJI" started.
+2026-12-23 16:24:53.853 +07:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-12-23 16:24:53.954 +07:00 [INF] Hosting environment: Development
+2026-12-23 16:24:53.911 +07:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.AuthenticateAsServerAsync(SslServerAuthenticationOptions sslServerAuthenticationOptions, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-12-23 16:24:53.961 +07:00 [INF] Content root path: D:\Phân tích thiết kế hướng dịch vụ\NganQuy-ChiTieu_NguoiDung\NganQuy-ChiTieu_NguoiDung
+2026-12-23 16:24:53.911 +07:00 [DBG] Failed to authenticate HTTPS connection.
+System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport stream.
+   at System.Net.Security.SslStream.ReceiveHandshakeFrameAsync[TIOAdapter](CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ForceAuthenticationAsync[TIOAdapter](Boolean receiveFirst, Byte[] reAuthenticationData, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationWithTelemetryAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.ProcessAuthenticationAsync(Boolean isAsync, CancellationToken cancellationToken)
+   at System.Net.Security.SslStream.AuthenticateAsServerAsync(SslServerAuthenticationOptions sslServerAuthenticationOptions, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware.OnConnectionAsync(ConnectionContext context)
+2026-12-23 16:24:54.188 +07:00 [DBG] Hosting started
+2026-12-23 16:24:54.191 +07:00 [DBG] Connection id "0HNR0QQD4TTJH" stopped.
+2026-12-23 16:24:54.198 +07:00 [DBG] Connection id "0HNR0QQD4TTJI" stopped.
+2026-12-23 16:24:54.206 +07:00 [DBG] Connection id "0HNR0QQD4TTJH" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-12-23 16:24:54.211 +07:00 [DBG] Connection id "0HNR0QQD4TTJI" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-12-23 16:24:57.169 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" accepted.
+2026-12-23 16:24:57.510 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" started.
+2026-12-23 16:24:57.510 +07:00 [DBG] Connection id "0HNR0QQD4TTJL" accepted.
+2026-12-23 16:24:57.551 +07:00 [DBG] Connection id "0HNR0QQD4TTJL" started.
+2026-12-23 16:24:57.635 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" received FIN.
+2026-12-23 16:24:57.681 +07:00 [DBG] Connection 0HNR0QQD4TTJK established using the following protocol: "Tls13"
+2026-12-23 16:24:57.681 +07:00 [DBG] Connection 0HNR0QQD4TTJL established using the following protocol: "Tls13"
+2026-12-23 16:24:57.754 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" is closed. The last processed stream ID was 0.
+2026-12-23 16:24:57.774 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" sending FIN because: "The Socket transport's send loop completed gracefully."
+2026-12-23 16:24:57.785 +07:00 [DBG] The connection queue processing loop for 0HNR0QQD4TTJK completed.
+2026-12-23 16:24:57.790 +07:00 [DBG] Connection id "0HNR0QQD4TTJK" stopped.
+2026-12-23 16:24:57.902 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger - null null
+2026-12-23 16:24:58.271 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger - 301 0 null 415.2536ms
+2026-12-23 16:24:58.286 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/index.html - null null
+2026-12-23 16:24:58.551 +07:00 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-12-23 16:24:58.565 +07:00 [DBG] Response markup was updated to include Browser Link script injection.
+2026-12-23 16:24:58.571 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/index.html - 200 null text/html;charset=utf-8 284.175ms
+2026-12-23 16:24:58.601 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/swagger-ui.css - null null
+2026-12-23 16:24:58.605 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/swagger-ui-bundle.js - null null
+2026-12-23 16:24:58.605 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/index.css - null null
+2026-12-23 16:24:58.613 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-23 16:24:58.673 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/index.css - 200 152 text/css 67.5889ms
+2026-12-23 16:24:58.712 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/index.js - null null
+2026-12-23 16:24:58.718 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/_vs/browserLink - null null
+2026-12-23 16:24:58.744 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/index.js - 200 null application/javascript;charset=utf-8 31.6313ms
+2026-12-23 16:24:58.748 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/swagger-ui-standalone-preset.js - 200 81592 text/javascript 135.0449ms
+2026-12-23 16:24:58.748 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/swagger-ui.css - 200 27287 text/css 147.4418ms
+2026-12-23 16:24:58.780 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/swagger-ui-bundle.js - 200 454708 text/javascript 173.4314ms
+2026-12-23 16:24:58.951 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/_vs/browserLink - 200 null text/javascript; charset=UTF-8 233.3375ms
+2026-12-23 16:24:59.410 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/v1/swagger.json - null null
+2026-12-23 16:24:59.472 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/favicon-32x32.png - null null
+2026-12-23 16:24:59.535 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 125.2055ms
+2026-12-23 16:24:59.638 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/favicon-32x32.png - 200 628 image/png 165.5915ms

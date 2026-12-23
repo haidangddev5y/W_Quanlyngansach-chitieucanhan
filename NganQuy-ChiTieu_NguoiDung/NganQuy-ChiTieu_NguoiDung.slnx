@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BLL/BLL.csproj" />
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="Model/Model.csproj" />
+  <Project Path="NganQuy-ChiTieu_NguoiDung/NganQuy-ChiTieu_NguoiDung.csproj" />
+</Solution>

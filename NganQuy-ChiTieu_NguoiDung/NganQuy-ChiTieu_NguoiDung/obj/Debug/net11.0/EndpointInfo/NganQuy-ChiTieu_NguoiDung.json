@@ -1,0 +1,9 @@
+{
+  "openapi": "3.0.4",
+  "info": {
+    "title": "NganQuy-ChiTieu_NguoiDung",
+    "version": "1.0"
+  },
+  "paths": { },
+  "components": { }
+}
