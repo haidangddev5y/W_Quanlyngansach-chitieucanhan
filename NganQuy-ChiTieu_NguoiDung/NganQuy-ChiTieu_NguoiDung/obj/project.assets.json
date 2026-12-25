@@ -2362,9 +2362,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Phân tích thiết kế hướng dịch vụ\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung.csproj",
-      "projectName": "NganQuy-ChiTieu_NguoiDung",
-      "projectPath": "D:\\Phân tích thiết kế hướng dịch vụ\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung.csproj",
+      "projectUniqueName": "D:\\Phân tích thiết kế hướng dịch vụ\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Web API.csproj",
+      "projectName": "Web API",
+      "projectPath": "D:\\Phân tích thiết kế hướng dịch vụ\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Web API.csproj",
       "packagesPath": "C:\\Users\\haida_cxpflk1\\.nuget\\packages\\",
       "outputPath": "D:\\Phân tích thiết kế hướng dịch vụ\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\obj\\",
       "projectStyle": "PackageReference",

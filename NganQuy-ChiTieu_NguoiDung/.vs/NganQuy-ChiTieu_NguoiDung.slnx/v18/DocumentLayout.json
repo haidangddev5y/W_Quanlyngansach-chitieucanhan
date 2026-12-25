@@ -3,8 +3,60 @@
   "WorkspaceRootPath": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FF519663-1994-4FDD-A8AB-D4231A62CFEA}|NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\nganquy-chitieu_nguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FF519663-1994-4FDD-A8AB-D4231A62CFEA}|NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung.csproj|solutionrelative:nganquy-chitieu_nguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\helper\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\helper\\interfaces\\idatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\helper\\interfaces\\idatabasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\bll\\xacthucbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\xacthucbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\bll\\interfaces\\ixacthucbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5875EBB1-01BE-2D17-3613-D0BAD09CBB40}|BLL\\BLL.csproj|solutionrelative:bll\\interfaces\\ixacthucbusiness.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\nguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\nguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\interfaces\\inguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\inguoidungrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\helper\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\helper\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12357D34-2A02-1ECD-BC6C-D84ADDC1A72E}|DAL\\DAL.csproj|solutionrelative:dal\\dal.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\model\\dangkymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|solutionrelative:model\\dangkymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\model\\dangnhapmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|solutionrelative:model\\dangnhapmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\model\\nguoidungmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|solutionrelative:model\\nguoidungmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\model\\ketquaxacthucmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4923625-668A-95CB-F92E-EAD08FFFA065}|Model\\Model.csproj|solutionrelative:model\\ketquaxacthucmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C6F73C3-C0C1-A4D7-3C25-E24B4AC46E87}|NganQuy-ChiTieu_NguoiDung\\Web API.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\nganquy-chitieu_nguoidung\\controllers\\xacthuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C6F73C3-C0C1-A4D7-3C25-E24B4AC46E87}|NganQuy-ChiTieu_NguoiDung\\Web API.csproj|solutionrelative:nganquy-chitieu_nguoidung\\controllers\\xacthuccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1C6F73C3-C0C1-A4D7-3C25-E24B4AC46E87}|NganQuy-ChiTieu_NguoiDung\\Web API.csproj|d:\\ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\nganquy-chitieu_nguoidung\\nganquy-chitieu_nguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C6F73C3-C0C1-A4D7-3C25-E24B4AC46E87}|NganQuy-ChiTieu_NguoiDung\\Web API.csproj|solutionrelative:nganquy-chitieu_nguoidung\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,15 +71,184 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\Helper\\DatabaseHelper.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\DatabaseHelper.cs",
+              "RelativeToolTip": "DAL\\Helper\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:06:01.054Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DAL",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\DAL.csproj",
+              "RelativeDocumentMoniker": "DAL\\DAL.csproj",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\DAL.csproj",
+              "RelativeToolTip": "DAL\\DAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-23T09:51:38.408Z",
+              "OwnerCaption": "DAL"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IDatabaseHelper.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "RelativeDocumentMoniker": "DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "RelativeToolTip": "DAL\\Helper\\Interfaces\\IDatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:04:38.26Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "XacThucController.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Controllers\\XacThucController.cs",
+              "RelativeDocumentMoniker": "NganQuy-ChiTieu_NguoiDung\\Controllers\\XacThucController.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Controllers\\XacThucController.cs",
+              "RelativeToolTip": "NganQuy-ChiTieu_NguoiDung\\Controllers\\XacThucController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:02:45.441Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "XacThucBusiness.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\BLL\\XacThucBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\XacThucBusiness.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\BLL\\XacThucBusiness.cs",
+              "RelativeToolTip": "BLL\\XacThucBusiness.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:01:28.301Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IXacThucBusiness.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\BLL\\Interfaces\\IXacThucBusiness.cs",
+              "RelativeDocumentMoniker": "BLL\\Interfaces\\IXacThucBusiness.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\BLL\\Interfaces\\IXacThucBusiness.cs",
+              "RelativeToolTip": "BLL\\Interfaces\\IXacThucBusiness.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:53:35.167Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NguoiDungRepository.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\NguoiDungRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\NguoiDungRepository.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\NguoiDungRepository.cs",
+              "RelativeToolTip": "DAL\\NguoiDungRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:45:21.752Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Program.cs",
               "RelativeDocumentMoniker": "NganQuy-ChiTieu_NguoiDung\\Program.cs",
               "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\NganQuy-ChiTieu_NguoiDung\\Program.cs",
               "RelativeToolTip": "NganQuy-ChiTieu_NguoiDung\\Program.cs",
-              "ViewState": "AgIAAC8AAADo/////38ZwEkAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAcAAADAZ2ZmZmYkwCoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T09:21:21.632Z",
-              "EditorCaption": "",
+              "WhenOpened": "2026-12-23T09:34:35.214Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "INguoiDungRepository.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Interfaces\\INguoiDungRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\INguoiDungRepository.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Interfaces\\INguoiDungRepository.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\INguoiDungRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:44:47.877Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\AppSettings.cs",
+              "RelativeDocumentMoniker": "DAL\\Helper\\AppSettings.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\DAL\\Helper\\AppSettings.cs",
+              "RelativeToolTip": "DAL\\Helper\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:44:10.271Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "NguoiDungModel.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\NguoiDungModel.cs",
+              "RelativeDocumentMoniker": "Model\\NguoiDungModel.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\NguoiDungModel.cs",
+              "RelativeToolTip": "Model\\NguoiDungModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:42:17.592Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KetQuaXacThucModel.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\KetQuaXacThucModel.cs",
+              "RelativeDocumentMoniker": "Model\\KetQuaXacThucModel.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\KetQuaXacThucModel.cs",
+              "RelativeToolTip": "Model\\KetQuaXacThucModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:42:51.984Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DangNhapModel.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\DangNhapModel.cs",
+              "RelativeDocumentMoniker": "Model\\DangNhapModel.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\DangNhapModel.cs",
+              "RelativeToolTip": "Model\\DangNhapModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:35:33.273Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DangKyModel.cs",
+              "DocumentMoniker": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\DangKyModel.cs",
+              "RelativeDocumentMoniker": "Model\\DangKyModel.cs",
+              "ToolTip": "D:\\Ph\u00E2n t\u00EDch thi\u1EBFt k\u1EBF h\u01B0\u1EDBng d\u1ECBch v\u1EE5\\NganQuy-ChiTieu_NguoiDung\\Model\\DangKyModel.cs",
+              "RelativeToolTip": "Model\\DangKyModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T09:35:04.209Z",
               "OwnerCaption": "%2"
             }
           ]

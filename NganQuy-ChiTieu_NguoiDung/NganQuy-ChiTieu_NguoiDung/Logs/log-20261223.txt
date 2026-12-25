@@ -85,3 +85,149 @@ System.IO.IOException: Received an unexpected EOF or 0 bytes from the transport 
 2026-12-23 16:24:59.472 +07:00 [INF] Request starting HTTP/2 GET https://localhost:5011/swagger/favicon-32x32.png - null null
 2026-12-23 16:24:59.535 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 125.2055ms
 2026-12-23 16:24:59.638 +07:00 [INF] Request finished HTTP/2 GET https://localhost:5011/swagger/favicon-32x32.png - 200 628 image/png 165.5915ms
+2026-12-23 17:07:54.531 +07:00 [DBG] Registered model binder providers, in the following order: ["Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider","Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider"]
+2026-12-23 17:07:55.031 +07:00 [DBG] Hosting starting
+2026-12-23 17:07:55.111 +07:00 [INF] User profile is available. Using 'C:\Users\haida_cxpflk1\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-12-23 17:07:55.138 +07:00 [DBG] Reading data from file 'C:\Users\haida_cxpflk1\AppData\Local\ASP.NET\DataProtection-Keys\key-0ccebd60-f85e-46b9-b550-b8ef20733998.xml'.
+2026-12-23 17:07:55.183 +07:00 [DBG] Found key {0ccebd60-f85e-46b9-b550-b8ef20733998}.
+2026-12-23 17:07:55.221 +07:00 [DBG] Considering key {0ccebd60-f85e-46b9-b550-b8ef20733998} with expiration date 2027-02-23 08:56:14Z as default key.
+2026-12-23 17:07:55.228 +07:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=11.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-12-23 17:07:55.235 +07:00 [DBG] Decrypting secret element using Windows DPAPI.
+2026-12-23 17:07:55.243 +07:00 [DBG] Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=11.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+2026-12-23 17:07:55.253 +07:00 [DBG] Opening CNG algorithm 'AES' from provider 'null' with chaining mode CBC.
+2026-12-23 17:07:55.257 +07:00 [DBG] Opening CNG algorithm 'SHA256' from provider 'null' with HMAC.
+2026-12-23 17:07:55.263 +07:00 [DBG] Using key {0ccebd60-f85e-46b9-b550-b8ef20733998} as the default key.
+2026-12-23 17:07:55.265 +07:00 [DBG] Key ring with default key {0ccebd60-f85e-46b9-b550-b8ef20733998} was loaded during application startup.
+2026-12-23 17:07:55.998 +07:00 [DBG] Middleware configuration started with options: {AllowedHosts = *, AllowEmptyHosts = True, IncludeFailureMessage = True}
+2026-12-23 17:07:56.000 +07:00 [DBG] Wildcard detected, all requests with hosts will be allowed.
+2026-12-23 17:07:56.017 +07:00 [DBG] Loaded hosting startup assembly Web API
+2026-12-23 17:07:56.018 +07:00 [DBG] Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+2026-12-23 17:07:56.019 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.ApiEndpointDiscovery
+2026-12-23 17:07:56.019 +07:00 [DBG] Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+2026-12-23 17:07:56.263 +07:00 [DBG] Executing API description provider 'EndpointMetadataApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v11.0.0.0.
+2026-12-23 17:07:56.269 +07:00 [DBG] Executing API description provider 'DefaultApiDescriptionProvider' from assembly Microsoft.AspNetCore.Mvc.ApiExplorer v11.0.0.0.
+2026-12-23 17:07:56.697 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger - null null
+2026-12-23 17:07:56.942 +07:00 [DBG] Hosting started
+2026-12-23 17:07:57.964 +07:00 [DBG] Connection ID "17942340920544329735" disconnecting.
+2026-12-23 17:07:57.972 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/index.html - null null
+2026-12-23 17:07:57.976 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger - 301 null null 1455.8175ms
+2026-12-23 17:07:58.216 +07:00 [DBG] Response markup is scheduled to include Browser Link script injection.
+2026-12-23 17:07:58.281 +07:00 [DBG] Response markup was updated to include Browser Link script injection.
+2026-12-23 17:07:58.285 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/index.html - 200 null text/html;charset=utf-8 313.1986ms
+2026-12-23 17:07:58.322 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/index.js - null null
+2026-12-23 17:07:58.323 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/index.css - null null
+2026-12-23 17:07:58.323 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/swagger-ui.css - null null
+2026-12-23 17:07:58.327 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/swagger-ui-bundle.js - null null
+2026-12-23 17:07:58.328 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/swagger-ui-standalone-preset.js - null null
+2026-12-23 17:07:58.331 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/index.js - 200 null application/javascript;charset=utf-8 38.0555ms
+2026-12-23 17:07:58.366 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/swagger-ui.css - 200 27287 text/css 43.2472ms
+2026-12-23 17:07:58.393 +07:00 [DBG] Connection ID "18302628895028936707" disconnecting.
+2026-12-23 17:07:58.392 +07:00 [DBG] Connection ID "18374686489066864644" disconnecting.
+2026-12-23 17:07:58.396 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/swagger-ui-standalone-preset.js - 200 81592 text/javascript 67.9012ms
+2026-12-23 17:07:58.393 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/index.css - 200 152 text/css 100.0823ms
+2026-12-23 17:07:58.397 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/_vs/browserLink - null null
+2026-12-23 17:07:58.446 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/swagger-ui-bundle.js - 200 454708 text/javascript 119.9942ms
+2026-12-23 17:07:58.448 +07:00 [DBG] Connection ID "18086456108620185607" disconnecting.
+2026-12-23 17:07:58.563 +07:00 [DBG] Connection ID "18374686489066864646" disconnecting.
+2026-12-23 17:07:58.568 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/_vs/browserLink - 200 null text/javascript; charset=UTF-8 171.7025ms
+2026-12-23 17:07:59.181 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/v1/swagger.json - null null
+2026-12-23 17:07:59.235 +07:00 [INF] Request starting HTTP/2 GET https://localhost:44397/swagger/favicon-32x32.png - null null
+2026-12-23 17:07:59.245 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/favicon-32x32.png - 200 628 image/png 10.0608ms
+2026-12-23 17:07:59.268 +07:00 [DBG] Connection ID "18374686480476930074" disconnecting.
+2026-12-23 17:07:59.268 +07:00 [INF] Request finished HTTP/2 GET https://localhost:44397/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 87.2733ms
+2026-12-23 17:08:33.080 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - application/json 150
+2026-12-23 17:08:33.140 +07:00 [DBG] 1 candidate(s) found for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:08:33.142 +07:00 [DBG] Endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)' with route pattern 'api/xac-thuc/dang-ky' is valid for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:08:33.145 +07:00 [DBG] Request matched endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:08:33.149 +07:00 [DBG] The request has an origin header: 'https://localhost:44397'.
+2026-12-23 17:08:33.150 +07:00 [INF] CORS policy execution successful.
+2026-12-23 17:08:33.241 +07:00 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-12-23 17:08:33.250 +07:00 [INF] Executing endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:08:33.297 +07:00 [INF] Route matched with {action = "DangKy", controller = "XacThuc"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DangKy(Model.DangKyModel) on controller User.API.Controllers.XacThucController (Web API).
+2026-12-23 17:08:33.300 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-23 17:08:33.301 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-23 17:08:33.302 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-23 17:08:33.303 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-23 17:08:33.304 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-23 17:08:33.308 +07:00 [DBG] Executing controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:08:33.312 +07:00 [DBG] Executed controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:08:33.319 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:08:33.323 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' using the name '' in request data ...
+2026-12-23 17:08:33.327 +07:00 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-12-23 17:08:33.353 +07:00 [DBG] JSON input formatter succeeded, deserializing to type 'Model.DangKyModel'
+2026-12-23 17:08:33.353 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:08:33.354 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:08:33.354 +07:00 [DBG] Attempting to validate the bound parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:08:33.373 +07:00 [DBG] Done attempting to validate the bound parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:08:35.441 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-12-23 17:08:35.445 +07:00 [DBG] No information found on request to perform content negotiation.
+2026-12-23 17:08:35.445 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-23 17:08:35.446 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-23 17:08:35.448 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-23 17:08:35.449 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.KetQuaXacThucModel'.
+2026-12-23 17:08:35.480 +07:00 [INF] Executed action User.API.Controllers.XacThucController.DangKy (Web API) in 2170.7768ms
+2026-12-23 17:08:35.481 +07:00 [INF] Executed endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:08:35.482 +07:00 [DBG] Connection ID "17942340920544329741" disconnecting.
+2026-12-23 17:08:35.483 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - 200 null application/json; charset=utf-8 2402.0771ms
+2026-12-23 17:09:36.147 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - application/json 156
+2026-12-23 17:09:36.152 +07:00 [DBG] 1 candidate(s) found for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:09:36.152 +07:00 [DBG] Endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)' with route pattern 'api/xac-thuc/dang-ky' is valid for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:09:36.152 +07:00 [DBG] Request matched endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:09:36.153 +07:00 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-12-23 17:09:36.153 +07:00 [INF] Executing endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:09:36.153 +07:00 [INF] Route matched with {action = "DangKy", controller = "XacThuc"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DangKy(Model.DangKyModel) on controller User.API.Controllers.XacThucController (Web API).
+2026-12-23 17:09:36.154 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-23 17:09:36.154 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-23 17:09:36.154 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-23 17:09:36.154 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-23 17:09:36.155 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-23 17:09:36.156 +07:00 [DBG] Executing controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:09:36.157 +07:00 [DBG] Executed controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:09:36.158 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:09:36.161 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' using the name '' in request data ...
+2026-12-23 17:09:36.161 +07:00 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-12-23 17:09:36.162 +07:00 [DBG] JSON input formatter succeeded, deserializing to type 'Model.DangKyModel'
+2026-12-23 17:09:36.162 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:09:36.162 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:09:36.162 +07:00 [DBG] Attempting to validate the bound parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:09:36.163 +07:00 [DBG] Done attempting to validate the bound parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:09:36.556 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-12-23 17:09:36.556 +07:00 [DBG] No information found on request to perform content negotiation.
+2026-12-23 17:09:36.556 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-23 17:09:36.556 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-23 17:09:36.556 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-23 17:09:36.557 +07:00 [INF] Executing BadRequestObjectResult, writing value of type '<>f__AnonymousType0`2[[System.Boolean, System.Private.CoreLib, Version=11.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=11.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-12-23 17:09:36.582 +07:00 [INF] Executed action User.API.Controllers.XacThucController.DangKy (Web API) in 426.8157ms
+2026-12-23 17:09:36.583 +07:00 [INF] Executed endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:09:36.594 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - 400 null application/json; charset=utf-8 447.7188ms
+2026-12-23 17:10:34.625 +07:00 [INF] Request starting HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - application/json 200
+2026-12-23 17:10:34.626 +07:00 [DBG] 1 candidate(s) found for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:10:34.626 +07:00 [DBG] Endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)' with route pattern 'api/xac-thuc/dang-ky' is valid for the request path '/api/xac-thuc/dang-ky'
+2026-12-23 17:10:34.626 +07:00 [DBG] Request matched endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:10:34.632 +07:00 [DBG] AuthenticationScheme: Bearer was not authenticated.
+2026-12-23 17:10:34.633 +07:00 [INF] Executing endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:10:34.633 +07:00 [INF] Route matched with {action = "DangKy", controller = "XacThuc"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult DangKy(Model.DangKyModel) on controller User.API.Controllers.XacThucController (Web API).
+2026-12-23 17:10:34.633 +07:00 [DBG] Execution plan of authorization filters (in the following order): ["None"]
+2026-12-23 17:10:34.633 +07:00 [DBG] Execution plan of resource filters (in the following order): ["None"]
+2026-12-23 17:10:34.634 +07:00 [DBG] Execution plan of action filters (in the following order): ["Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000)","Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)"]
+2026-12-23 17:10:34.634 +07:00 [DBG] Execution plan of exception filters (in the following order): ["None"]
+2026-12-23 17:10:34.634 +07:00 [DBG] Execution plan of result filters (in the following order): ["Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)"]
+2026-12-23 17:10:34.634 +07:00 [DBG] Executing controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:10:34.635 +07:00 [DBG] Executed controller factory for controller User.API.Controllers.XacThucController (Web API)
+2026-12-23 17:10:34.635 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:10:34.636 +07:00 [DBG] Attempting to bind parameter 'model' of type 'Model.DangKyModel' using the name '' in request data ...
+2026-12-23 17:10:34.636 +07:00 [DBG] Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+2026-12-23 17:10:34.637 +07:00 [DBG] JSON input formatter succeeded, deserializing to type 'Model.DangKyModel'
+2026-12-23 17:10:34.637 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:10:34.637 +07:00 [DBG] Done attempting to bind parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:10:34.638 +07:00 [DBG] Attempting to validate the bound parameter 'model' of type 'Model.DangKyModel' ...
+2026-12-23 17:10:34.638 +07:00 [DBG] Done attempting to validate the bound parameter 'model' of type 'Model.DangKyModel'.
+2026-12-23 17:10:35.118 +07:00 [DBG] List of registered output formatters, in the following order: ["Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter","Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter"]
+2026-12-23 17:10:35.118 +07:00 [DBG] No information found on request to perform content negotiation.
+2026-12-23 17:10:35.118 +07:00 [DBG] Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+2026-12-23 17:10:35.118 +07:00 [DBG] Attempting to select the first formatter in the output formatters list which can write the result.
+2026-12-23 17:10:35.119 +07:00 [DBG] Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+2026-12-23 17:10:35.119 +07:00 [INF] Executing OkObjectResult, writing value of type 'Model.KetQuaXacThucModel'.
+2026-12-23 17:10:35.121 +07:00 [INF] Executed action User.API.Controllers.XacThucController.DangKy (Web API) in 487.0428ms
+2026-12-23 17:10:35.124 +07:00 [INF] Executed endpoint 'User.API.Controllers.XacThucController.DangKy (Web API)'
+2026-12-23 17:10:35.125 +07:00 [INF] Request finished HTTP/2 POST https://localhost:44397/api/xac-thuc/dang-ky - 200 null application/json; charset=utf-8 530.424ms

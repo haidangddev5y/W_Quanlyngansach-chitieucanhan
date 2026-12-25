@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "ContainingType": "User.API.Controllers.XacThucController",
+    "Method": "DangKy",
+    "RelativePath": "api/xac-thuc/dang-ky",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Model.DangKyModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "User.API.Controllers.XacThucController",
+    "Method": "DangNhap",
+    "RelativePath": "api/xac-thuc/dang-nhap",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Model.DangNhapModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

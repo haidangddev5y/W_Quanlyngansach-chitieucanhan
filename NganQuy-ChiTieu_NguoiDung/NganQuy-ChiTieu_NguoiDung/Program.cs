@@ -7,6 +7,7 @@ using BLL.Interfaces;
 using DAL;
 using DAL.Helper;
 using DAL.Interfaces;
+using DAL.Helper.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -26,19 +27,17 @@ builder.Services.AddCors(options =>
 });
 
 // ---------- DI: hạ tầng ----------
-//builder.Services.AddTransient<IDatabaseHelper, DatabaseHelper>();
-
-// ---------- DI: Repositories (bổ sung dần theo từng API) ----------
-
-// ---------- DI: Businesses (bổ sung dần theo từng API) ----------
+builder.Services.AddTransient<IDatabaseHelper, DatabaseHelper>();
+builder.Services.AddTransient<INguoiDungRepository, NguoiDungRepository>();
+builder.Services.AddTransient<IXacThucBusiness, XacThucBusiness>();
 
 // ---------- AppSettings + JWT ----------
 IConfiguration configuration = builder.Configuration;
 var appSettingsSection = configuration.GetSection("AppSettings");
-//builder.Services.Configure<AppSettings>(appSettingsSection);
+builder.Services.Configure<AppSettings>(appSettingsSection);
 
-//var appSettings = appSettingsSection.Get<AppSettings>()!;
-//var key = Encoding.UTF8.GetBytes(appSettings.Secret);
+var appSettings = appSettingsSection.Get<AppSettings>()!;
+var key = Encoding.UTF8.GetBytes(appSettings.Secret);
 
 builder.Services.AddAuthentication(x =>
 {
